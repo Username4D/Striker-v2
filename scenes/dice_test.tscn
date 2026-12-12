@@ -2,64 +2,56 @@
 
 [ext_resource type="PackedScene" uid="uid://7mm0bkp4o0e8" path="res://scenes/dice.tscn" id="1_oa8ot"]
 
+[sub_resource type="Gradient" id="Gradient_oa8ot"]
+colors = PackedColorArray(0.98039216, 0.98039216, 0.9764706, 1, 0.9607843, 0.9607843, 0.95686275, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wgacb"]
+gradient = SubResource("Gradient_oa8ot")
+fill_from = Vector2(1, 1)
+fill_to = Vector2(0, 0)
+
 [node name="dice_test" type="Node2D" unique_id=826691269]
 
-[node name="dice" parent="." unique_id=125859936 instance=ExtResource("1_oa8ot")]
-offset_left = 128.0
-offset_top = 128.0
-offset_right = 192.0
-offset_bottom = 192.0
+[node name="TextureRect" type="TextureRect" parent="." unique_id=733736692]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("GradientTexture2D_wgacb")
 
-[node name="dice2" parent="." unique_id=812022315 instance=ExtResource("1_oa8ot")]
-offset_left = 200.0
-offset_top = 128.0
-offset_right = 264.0
-offset_bottom = 192.0
+[node name="dices" type="Node2D" parent="." unique_id=1447401829]
+position = Vector2(344, 292)
 
-[node name="dice3" parent="." unique_id=1840316582 instance=ExtResource("1_oa8ot")]
-offset_left = 272.0
-offset_top = 128.0
-offset_right = 336.0
-offset_bottom = 192.0
+[node name="dice" parent="dices" unique_id=125859936 instance=ExtResource("1_oa8ot")]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 64.0
+offset_bottom = 64.0
 
-[node name="dice4" parent="." unique_id=1579092142 instance=ExtResource("1_oa8ot")]
-offset_left = 344.0
-offset_top = 128.0
-offset_right = 408.0
-offset_bottom = 192.0
+[node name="dice2" parent="dices" unique_id=812022315 instance=ExtResource("1_oa8ot")]
+offset_left = 80.0
+offset_top = 0.0
+offset_right = 144.0
+offset_bottom = 64.0
 
-[node name="dice5" parent="." unique_id=647459205 instance=ExtResource("1_oa8ot")]
-offset_left = 416.0
-offset_top = 128.0
-offset_right = 480.0
-offset_bottom = 192.0
+[node name="dice3" parent="dices" unique_id=1840316582 instance=ExtResource("1_oa8ot")]
+offset_left = 160.0
+offset_top = 0.0
+offset_right = 224.0
+offset_bottom = 64.0
 
-[node name="dice6" parent="." unique_id=1722503327 instance=ExtResource("1_oa8ot")]
-offset_left = 128.0
-offset_top = 200.0
-offset_right = 192.0
-offset_bottom = 264.0
+[node name="dice4" parent="dices" unique_id=1579092142 instance=ExtResource("1_oa8ot")]
+offset_left = 240.0
+offset_top = 0.0
+offset_right = 304.0
+offset_bottom = 64.0
 
-[node name="dice7" parent="." unique_id=176545803 instance=ExtResource("1_oa8ot")]
-offset_left = 200.0
-offset_top = 200.0
-offset_right = 264.0
-offset_bottom = 264.0
+[node name="dice5" parent="dices" unique_id=647459205 instance=ExtResource("1_oa8ot")]
+offset_left = 320.0
+offset_top = 0.0
+offset_right = 384.0
+offset_bottom = 64.0
 
-[node name="dice8" parent="." unique_id=1426179888 instance=ExtResource("1_oa8ot")]
-offset_left = 272.0
-offset_top = 200.0
-offset_right = 336.0
-offset_bottom = 264.0
-
-[node name="dice9" parent="." unique_id=1620886745 instance=ExtResource("1_oa8ot")]
-offset_left = 344.0
-offset_top = 200.0
-offset_right = 408.0
-offset_bottom = 264.0
-
-[node name="dice10" parent="." unique_id=1775264721 instance=ExtResource("1_oa8ot")]
-offset_left = 416.0
-offset_top = 200.0
-offset_right = 480.0
-offset_bottom = 264.0
+[node name="dice6" parent="dices" unique_id=1722503327 instance=ExtResource("1_oa8ot")]
+offset_left = 400.0
+offset_top = 0.0
+offset_right = 464.0
+offset_bottom = 64.0

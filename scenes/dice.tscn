@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c5i6t7ov0p323" path="res://scripts/dice.gd" id="1_27nyo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tvg4"]
-bg_color = Color(0.99607843, 0.9490196, 0.9490196, 1)
+bg_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
 border_width_left = 6
 border_width_top = 6
 border_width_right = 6
