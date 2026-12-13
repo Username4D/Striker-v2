@@ -1,0 +1,31 @@
+[gd_resource type="Theme" format=3 uid="uid://moc41371b0ku"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v48t5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dwuk5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o1apd"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rkqp0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hsjqb"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[resource]
+Button/colors/icon_focus_color = Color(0.06666667, 0.09411765, 0.15294118, 1)
+Button/colors/icon_hover_color = Color(0.12156863, 0.16078432, 0.21568628, 1)
+Button/colors/icon_hover_pressed_color = Color(0.12156863, 0.16078432, 0.21568628, 1)
+Button/colors/icon_normal_color = Color(0.06666667, 0.09411765, 0.15294118, 1)
+Button/colors/icon_pressed_color = Color(0.12156863, 0.16078432, 0.21568628, 1)
+Button/styles/disabled = SubResource("StyleBoxEmpty_v48t5")
+Button/styles/focus = SubResource("StyleBoxEmpty_dwuk5")
+Button/styles/hover = SubResource("StyleBoxEmpty_o1apd")
+Button/styles/normal = SubResource("StyleBoxEmpty_rkqp0")
+Button/styles/pressed = SubResource("StyleBoxEmpty_hsjqb")

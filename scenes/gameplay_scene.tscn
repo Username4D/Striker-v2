@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://dn80bjyhnan5h"]
+
+[ext_resource type="PackedScene" uid="uid://7mm0bkp4o0e8" path="res://scenes/dice.tscn" id="1_01stm"]
+[ext_resource type="Script" uid="uid://b1h6fpo33ubne" path="res://scripts/gameplay_scene.gd" id="1_1126i"]
+[ext_resource type="FontFile" uid="uid://c1kmgea123afy" path="res://assets/Nunito-ExtraBold.otf" id="2_b2a1o"]
+[ext_resource type="Theme" uid="uid://moc41371b0ku" path="res://resources/app_main.tres" id="3_27dq3"]
+[ext_resource type="Texture2D" uid="uid://dc3qkgub0eg2e" path="res://assets/check-circle-1.svg" id="4_1126i"]
+[ext_resource type="Texture2D" uid="uid://co8rjwoqyaal2" path="res://assets/replay.svg" id="5_cd025"]
+
+[sub_resource type="Gradient" id="Gradient_oa8ot"]
+colors = PackedColorArray(0.98039216, 0.98039216, 0.9764706, 1, 0.9607843, 0.9607843, 0.95686275, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wgacb"]
+gradient = SubResource("Gradient_oa8ot")
+fill_from = Vector2(1, 1)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="FontVariation" id="FontVariation_mvhas"]
+base_font = ExtResource("2_b2a1o")
+variation_opentype = {
+2003265652: 842
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_xpbwm"]
+font = SubResource("FontVariation_mvhas")
+font_size = 19
+font_color = Color(0, 0, 0, 1)
+
+[node name="gameplay_scene" type="Node2D" unique_id=826691269]
+script = ExtResource("1_1126i")
+
+[node name="throw_section" type="Control" parent="." unique_id=876672907]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg" type="TextureRect" parent="throw_section" unique_id=733736692]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("GradientTexture2D_wgacb")
+
+[node name="dices" type="Node2D" parent="throw_section" unique_id=1447401829]
+unique_name_in_owner = true
+position = Vector2(344, 292)
+
+[node name="dice" parent="throw_section/dices" unique_id=125859936 instance=ExtResource("1_01stm")]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 64.0
+offset_bottom = 64.0
+
+[node name="dice2" parent="throw_section/dices" unique_id=812022315 instance=ExtResource("1_01stm")]
+offset_left = 80.0
+offset_top = 0.0
+offset_right = 144.0
+offset_bottom = 64.0
+
+[node name="dice3" parent="throw_section/dices" unique_id=1840316582 instance=ExtResource("1_01stm")]
+offset_left = 160.0
+offset_top = 0.0
+offset_right = 224.0
+offset_bottom = 64.0
+
+[node name="dice4" parent="throw_section/dices" unique_id=1579092142 instance=ExtResource("1_01stm")]
+offset_left = 240.0
+offset_top = 0.0
+offset_right = 304.0
+offset_bottom = 64.0
+
+[node name="dice5" parent="throw_section/dices" unique_id=647459205 instance=ExtResource("1_01stm")]
+offset_left = 320.0
+offset_top = 0.0
+offset_right = 384.0
+offset_bottom = 64.0
+
+[node name="dice6" parent="throw_section/dices" unique_id=1722503327 instance=ExtResource("1_01stm")]
+offset_left = 400.0
+offset_top = 0.0
+offset_right = 464.0
+offset_bottom = 64.0
+
+[node name="press_hints" type="Control" parent="throw_section" unique_id=1793231382]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="press_hint_bottom" type="Label" parent="throw_section/press_hints" unique_id=1888354473]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 352.0
+offset_right = 800.0
+offset_bottom = 416.0
+text = "TAP THE SCREEN TO ROLL"
+label_settings = SubResource("LabelSettings_xpbwm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="press_hint_top" type="Label" parent="throw_section/press_hints" unique_id=500926840]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 232.0
+offset_right = 800.0
+offset_bottom = 296.0015
+rotation = 3.1415927
+pivot_offset_ratio = Vector2(0.5, 0.5)
+text = "TAP THE SCREEN TO ROLL"
+label_settings = SubResource("LabelSettings_xpbwm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="roll_button" type="Button" parent="throw_section" unique_id=307486341]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 672.0
+
+[node name="post_roll_options" type="Control" parent="throw_section" unique_id=1667774479]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="keep" type="Button" parent="throw_section/post_roll_options" unique_id=1115381452]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 256.0
+offset_top = 292.0
+offset_right = 320.0
+offset_bottom = 356.0
+theme = ExtResource("3_27dq3")
+icon = ExtResource("4_1126i")
+icon_alignment = 1
+expand_icon = true
+
+[node name="redo" type="Button" parent="throw_section/post_roll_options" unique_id=1716794953]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 832.0
+offset_top = 292.0
+offset_right = 896.0
+offset_bottom = 356.0
+theme = ExtResource("3_27dq3")
+icon = ExtResource("5_cd025")
+icon_alignment = 1
+expand_icon = true
