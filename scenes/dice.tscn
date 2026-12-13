@@ -2,13 +2,22 @@
 
 [ext_resource type="Script" uid="uid://c5i6t7ov0p323" path="res://scripts/dice.gd" id="1_27nyo"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_27nyo"]
+resource_local_to_scene = true
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tvg4"]
-bg_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
+resource_local_to_scene = true
+bg_color = Color(0.6, 0.6, 0.6, 0)
 border_width_left = 6
 border_width_top = 6
 border_width_right = 6
 border_width_bottom = 6
-border_color = Color(0.9372549, 0.26666668, 0.26666668, 1)
+border_color = Color(1, 1, 1, 1)
 corner_radius_top_left = 12
 corner_radius_top_right = 12
 corner_radius_bottom_right = 12
@@ -1064,15 +1073,33 @@ _data = {
 &"RESET": SubResource("Animation_ocjtb")
 }
 
-[node name="dice" type="Panel" unique_id=125859936]
+[node name="dice" type="Control" unique_id=586810363]
+layout_mode = 3
+anchors_preset = 0
 offset_left = -32.0
 offset_top = -32.0
 offset_right = 32.0
 offset_bottom = 32.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_8tvg4")
 script = ExtResource("1_27nyo")
+outline_color = Color(0.9372549, 0.26666668, 0.26666668, 1)
+infill_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
+
+[node name="infill" type="Panel" parent="." unique_id=1385713029]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_27nyo")
+
+[node name="outline" type="Panel" parent="." unique_id=125859936]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8tvg4")
 
 [node name="dots" type="Node2D" parent="." unique_id=298367557]
+unique_name_in_owner = true
 modulate = Color(0.9372549, 0.26666668, 0.26666668, 1)
 
 [node name="dot" type="MeshInstance2D" parent="dots" unique_id=1771124143]
