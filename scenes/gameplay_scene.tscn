@@ -8,12 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://co8rjwoqyaal2" path="res://assets/replay.svg" id="5_cd025"]
 
 [sub_resource type="Gradient" id="Gradient_oa8ot"]
-colors = PackedColorArray(0.98039216, 0.98039216, 0.9764706, 1, 0.9607843, 0.9607843, 0.95686275, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.90588236, 0.8980392, 0.89411765, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_wgacb"]
 gradient = SubResource("Gradient_oa8ot")
-fill_from = Vector2(1, 1)
-fill_to = Vector2(0, 0)
+fill_from = Vector2(0.8717949, 0.74358976)
+fill_to = Vector2(1, 1)
 
 [sub_resource type="FontVariation" id="FontVariation_mvhas"]
 base_font = ExtResource("2_b2a1o")
