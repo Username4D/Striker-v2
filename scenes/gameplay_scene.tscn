@@ -12,7 +12,7 @@ colors = PackedColorArray(1, 1, 1, 1, 0.90588236, 0.8980392, 0.89411765, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_wgacb"]
 gradient = SubResource("Gradient_oa8ot")
-fill_from = Vector2(0.8717949, 0.74358976)
+fill_from = Vector2(0.5811966, 0.5470086)
 fill_to = Vector2(1, 1)
 
 [sub_resource type="FontVariation" id="FontVariation_mvhas"]
@@ -29,17 +29,18 @@ font_color = Color(0, 0, 0, 1)
 [node name="gameplay_scene" type="Node2D" unique_id=826691269]
 script = ExtResource("1_1126i")
 
+[node name="bg" type="TextureRect" parent="." unique_id=733736692]
+offset_left = -352.0
+offset_top = -480.0
+offset_right = 1472.0
+offset_bottom = 1056.0
+texture = SubResource("GradientTexture2D_wgacb")
+
 [node name="throw_section" type="Control" parent="." unique_id=876672907]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-
-[node name="bg" type="TextureRect" parent="throw_section" unique_id=733736692]
-layout_mode = 0
-offset_right = 1152.0
-offset_bottom = 648.0
-texture = SubResource("GradientTexture2D_wgacb")
 
 [node name="dices" type="Node2D" parent="throw_section" unique_id=1447401829]
 unique_name_in_owner = true
@@ -160,3 +161,6 @@ theme = ExtResource("3_27dq3")
 icon = ExtResource("5_cd025")
 icon_alignment = 1
 expand_icon = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2114187469]
+position = Vector2(576, 324)
