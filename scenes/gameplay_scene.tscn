@@ -6,6 +6,7 @@
 [ext_resource type="Theme" uid="uid://moc41371b0ku" path="res://resources/app_main.tres" id="3_27dq3"]
 [ext_resource type="Texture2D" uid="uid://dc3qkgub0eg2e" path="res://assets/check-circle-1.svg" id="4_1126i"]
 [ext_resource type="Texture2D" uid="uid://co8rjwoqyaal2" path="res://assets/replay.svg" id="5_cd025"]
+[ext_resource type="PackedScene" uid="uid://drc4536xekxx5" path="res://scenes/player_panel.tscn" id="7_cd025"]
 
 [sub_resource type="Gradient" id="Gradient_oa8ot"]
 colors = PackedColorArray(1, 1, 1, 1, 0.90588236, 0.8980392, 0.89411765, 1)
@@ -164,3 +165,50 @@ expand_icon = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2114187469]
 position = Vector2(576, 324)
+
+[node name="player_panels" type="Node2D" parent="." unique_id=73085137]
+
+[node name="top" type="Node2D" parent="player_panels" unique_id=1309108572]
+unique_name_in_owner = true
+
+[node name="player_panel" parent="player_panels/top" unique_id=396279660 instance=ExtResource("7_cd025")]
+offset_left = 768.0
+offset_top = 224.00002
+offset_right = 1024.0
+offset_bottom = 512.0
+rotation = 3.1415927
+
+[node name="player_panel2" parent="player_panels/top" unique_id=21348585 instance=ExtResource("7_cd025")]
+offset_left = 448.0
+offset_top = 224.00002
+offset_right = 704.0
+offset_bottom = 512.0
+rotation = 3.1415927
+
+[node name="player_panel3" parent="player_panels/top" unique_id=708962985 instance=ExtResource("7_cd025")]
+offset_left = 128.0
+offset_top = 224.00002
+offset_right = 384.0
+offset_bottom = 512.0
+rotation = 3.1415927
+
+[node name="bottom" type="Node2D" parent="player_panels" unique_id=743496808]
+unique_name_in_owner = true
+
+[node name="player_panel" parent="player_panels/bottom" unique_id=1872307594 instance=ExtResource("7_cd025")]
+offset_left = 448.0
+offset_top = 424.0
+offset_right = 704.0
+offset_bottom = 712.0025
+
+[node name="player_panel3" parent="player_panels/bottom" unique_id=669145655 instance=ExtResource("7_cd025")]
+offset_left = 128.0
+offset_top = 424.0
+offset_right = 384.0
+offset_bottom = 712.0025
+
+[node name="player_panel2" parent="player_panels/bottom" unique_id=1397305848 instance=ExtResource("7_cd025")]
+offset_left = 768.0
+offset_top = 424.0
+offset_right = 1024.0
+offset_bottom = 712.0025

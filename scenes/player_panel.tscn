@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://drc4536xekxx5"]
+
+[ext_resource type="PackedScene" uid="uid://7mm0bkp4o0e8" path="res://scenes/dice.tscn" id="1_int48"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5gxf"]
+bg_color = Color(0.99607843, 0.8862745, 0.8862745, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[node name="player_panel" type="Panel" unique_id=708962985]
+offset_right = 256.0
+offset_bottom = 288.0
+pivot_offset_ratio = Vector2(0.5, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_p5gxf")
+
+[node name="dice" parent="." unique_id=586810363 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 79.99999
+offset_bottom = 80.0
+
+[node name="dice2" parent="." unique_id=1023463915 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 16.0
+offset_right = 160.0
+offset_bottom = 80.0
+outline_color = Color(0.9764706, 0.4509804, 0.08627451, 1)
+infill_color = Color(0.99607843, 0.84313726, 0.6666667, 1)
+
+[node name="dice3" parent="." unique_id=1102455485 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 16.0
+offset_right = 240.0
+offset_bottom = 80.0
+outline_color = Color(0.98039216, 0.8, 0.08235294, 1)
+infill_color = Color(0.99607843, 0.9764706, 0.7647059, 1)
+
+[node name="dice4" parent="." unique_id=737964624 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 94.0
+offset_right = 79.99999
+offset_bottom = 157.99983
+outline_color = Color(0.5176471, 0.8, 0.08627451, 1)
+infill_color = Color(0.8509804, 0.9764706, 0.6156863, 1)
+
+[node name="dice5" parent="." unique_id=1497357058 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 94.0
+offset_right = 160.0
+offset_bottom = 158.0
+outline_color = Color(0.05490196, 0.64705884, 0.9137255, 1)
+infill_color = Color(0.7294118, 0.9019608, 0.99215686, 1)
+
+[node name="dice6" parent="." unique_id=736658778 instance=ExtResource("1_int48")]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 94.0
+offset_right = 240.0
+offset_bottom = 158.0
+outline_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
+infill_color = Color(0.9137255, 0.8352941, 1, 1)

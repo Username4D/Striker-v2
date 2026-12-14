@@ -30,5 +30,11 @@ func perform_throw():
 	
 	# post
 	%post_roll_options.visible = false
+
+func _process(delta: float) -> void:
+	print(get_viewport_rect().size.y)
+	%top.position.y = (648 - get_viewport_rect().size.y) / 2
+	%bottom.position.y =(648 - get_viewport_rect().size.y) / -2
+
 func _ready() -> void:
 	perform_throw()
