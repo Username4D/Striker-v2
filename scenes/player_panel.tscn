@@ -1,23 +1,52 @@
 [gd_scene format=3 uid="uid://drc4536xekxx5"]
 
 [ext_resource type="PackedScene" uid="uid://7mm0bkp4o0e8" path="res://scenes/dice.tscn" id="1_int48"]
+[ext_resource type="Script" uid="uid://dxdo36ro1rsqp" path="res://scripts/player_panel.gd" id="1_xjtha"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5gxf"]
-bg_color = Color(0.99607843, 0.8862745, 0.8862745, 1)
-border_width_left = 6
-border_width_top = 6
-border_width_right = 6
-border_width_bottom = 6
-border_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v48t5"]
+bg_color = Color(1, 1, 1, 1)
+border_color = Color(0, 0, 0, 0)
 corner_radius_top_left = 24
 corner_radius_top_right = 24
 corner_radius_bottom_right = 24
 corner_radius_bottom_left = 24
+anti_aliasing_size = 0.01
 
-[node name="player_panel" type="Panel" unique_id=708962985]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5gxf"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+anti_aliasing = false
+anti_aliasing_size = 0.01
+
+[node name="player_panel" type="Control" unique_id=1772656789]
+layout_mode = 3
+anchors_preset = 0
 offset_right = 256.0
 offset_bottom = 288.0
 pivot_offset_ratio = Vector2(0.5, 0)
+script = ExtResource("1_xjtha")
+
+[node name="panel_infill" type="Panel" parent="." unique_id=1247794224]
+self_modulate = Color(0.99607843, 0.8862745, 0.8862745, 1)
+show_behind_parent = true
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 288.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_v48t5")
+
+[node name="panel_outline" type="Panel" parent="." unique_id=1129917880]
+self_modulate = Color(0.99607843, 0.7921569, 0.7921569, 1)
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 288.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_p5gxf")
 
 [node name="dice" parent="." unique_id=586810363 instance=ExtResource("1_int48")]
