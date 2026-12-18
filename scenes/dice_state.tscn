@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://q1la5kvfngep"]
+
+[ext_resource type="Script" uid="uid://bpfsbp76wo6ob" path="res://scripts/dice_state.gd" id="1_hthrs"]
+
+[node name="dice_state" type="Node" unique_id=974114363]
+script = ExtResource("1_hthrs")
