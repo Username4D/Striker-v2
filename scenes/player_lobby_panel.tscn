@@ -1,0 +1,259 @@
+[gd_scene format=3 uid="uid://byswgyxsovt5y"]
+
+[ext_resource type="Script" uid="uid://47b80akaopm4" path="res://scripts/player_lobby_panel.gd" id="1_hwb2y"]
+[ext_resource type="Texture2D" uid="uid://bwaggi4cucf48" path="res://assets/remove-circle.svg" id="2_hwb2y"]
+[ext_resource type="Texture2D" uid="uid://caaf6smmot5om" path="res://assets/add-circle.svg" id="3_1s65t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1s65t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mgiis"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1o6tr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i1wx2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2p07p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v48t5"]
+bg_color = Color(1, 1, 1, 1)
+border_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+anti_aliasing_size = 0.01
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5gxf"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+anti_aliasing = false
+anti_aliasing_size = 0.01
+
+[sub_resource type="Animation" id="Animation_1s65t"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(192, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("add_button:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(96, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("add_button:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(32, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_1o6tr"]
+resource_name = "hide_panel"
+length = 0.5
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(0, -0.083333336, 0, 0, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(0, -0.083333336, 21.333334, 0, 0, 192, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("add_button:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(96, -0.083333336, 0, 0, 0, 96, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("add_button:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(160, -0.083333336, -21.333334, 0, 0, 32, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+
+[sub_resource type="Animation" id="Animation_mgiis"]
+resource_name = "show_panel"
+length = 0.5
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.083333336, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(192, -0.25, 0, 0.25, 0, 0, -0.083333336, 21.333334, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("add_button:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(96, -0.25, 0, 0.25, 0, 96, -0.083333336, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("add_button:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(32, -0.25, 0, 0.25, 0, 160, -0.083333336, -21.333334, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1o6tr"]
+_data = {
+&"RESET": SubResource("Animation_1s65t"),
+&"hide_panel": SubResource("Animation_1o6tr"),
+&"show_panel": SubResource("Animation_mgiis")
+}
+
+[node name="player_panel" type="Control" unique_id=1772656789]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 256.0
+offset_bottom = 512.0
+pivot_offset_ratio = Vector2(0.5, 0)
+script = ExtResource("1_hwb2y")
+infill_color = Color(0.99607843, 0.7921569, 0.7921569, 1)
+outline_color = Color(0.9882353, 0.64705884, 0.64705884, 1)
+accent_color = Color(0.972549, 0.44313726, 0.44313726, 1)
+
+[node name="add_button" type="Button" parent="." unique_id=315386907]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 96.0
+offset_top = 32.0
+offset_right = 160.0
+offset_bottom = 96.000015
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1s65t")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_mgiis")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1o6tr")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i1wx2")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2p07p")
+icon = ExtResource("3_1s65t")
+expand_icon = true
+
+[node name="panel" type="Control" parent="." unique_id=776667451]
+anchors_preset = 0
+offset_top = 192.0
+offset_right = 256.0
+offset_bottom = 480.0
+
+[node name="panel_infill" type="Panel" parent="panel" unique_id=1247794224]
+unique_name_in_owner = true
+modulate = Color(0.99607843, 0.8862745, 0.8862745, 1)
+show_behind_parent = true
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 288.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_v48t5")
+
+[node name="panel_outline" type="Panel" parent="panel" unique_id=1129917880]
+unique_name_in_owner = true
+modulate = Color(0.99607843, 0.7921569, 0.7921569, 1)
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 288.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_p5gxf")
+
+[node name="remove_button" type="Button" parent="panel" unique_id=1737498807]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 96.0
+offset_top = 64.0
+offset_right = 160.0
+offset_bottom = 128.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1s65t")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_mgiis")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1o6tr")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i1wx2")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2p07p")
+icon = ExtResource("2_hwb2y")
+expand_icon = true
+
+[node name="anim" type="AnimationPlayer" parent="." unique_id=1247680949]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_1o6tr")
+
+[connection signal="pressed" from="add_button" to="." method="_on_add_button_pressed"]
+[connection signal="pressed" from="panel/remove_button" to="." method="_on_remove_button_pressed"]
