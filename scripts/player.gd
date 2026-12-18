@@ -2,9 +2,16 @@ extends Node
 
 class_name player
 
-@export var current_card: Node
 @export var id: int
 @export var score: int
 
 func _new_card():
-	pass
+	for i in %dice_states.get_children():
+		i.queue_free()
+	var colors = ["RED", "ORANGE", "YELLOW", "GREEN", "BLUE", "PURPLE"]
+	colors.shuffle()
+	for i in range(1, 7):
+		%dice_states.add_child(dice_state.new(7 - i, colors[i - 1], 7 - i))
+
+func _ready() -> void:
+	_new_card()

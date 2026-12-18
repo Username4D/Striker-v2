@@ -4,3 +4,6 @@
 
 [node name="player" type="Node" unique_id=1748284650]
 script = ExtResource("1_3vyb7")
+
+[node name="dice_states" type="Node" parent="." unique_id=1811464378]
+unique_name_in_owner = true
