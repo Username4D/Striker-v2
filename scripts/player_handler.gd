@@ -10,6 +10,8 @@ func get_player(id: int) -> Node:
 		return
 	return %players.get_node(str(id))
 
+func get_all_players(): return %players.get_children()
+
 func clear_players():
 	for i in %players.get_children():
 		i.queue_free()

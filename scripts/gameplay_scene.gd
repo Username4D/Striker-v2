@@ -1,5 +1,7 @@
 extends Node2D
 
+var active_panels = []
+
 func perform_throw():
 	# prepare throw
 	%press_hints.visible = true
@@ -36,4 +38,10 @@ func _process(delta: float) -> void:
 	%bottom.position.y =(648 - get_viewport_rect().size.y) / -2
 
 func _ready() -> void:
-	perform_throw()
+	var players = PlayerHandler.get_all_players()
+	for i in %top.get_children() + %bottom.get_children():
+		if players.find_custom(func(x): return x.id == int(i.name)) == -1:
+			i.queue_free()
+		else:
+			i.player = players[players.find_custom(func(x): return x.id == int(i.name))]
+			active_panels.append(i)
