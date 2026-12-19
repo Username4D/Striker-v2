@@ -14,6 +14,7 @@ func _on_start_button_pressed() -> void:
 	await get_tree().process_frame
 	for i in %top.get_children() + %bottom.get_children():
 		if i.toggled: PlayerHandler.add_player(int(i.name))
+	GlobalViewport.transition_to_scene(load("res://scenes/gameplay_scene.tscn"))
 	
 	
 
