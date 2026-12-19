@@ -26,15 +26,106 @@ corner_radius_bottom_left = 24
 anti_aliasing = false
 anti_aliasing_size = 0.01
 
+[sub_resource type="Animation" id="Animation_xjtha"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2),
+"points": PackedFloat32Array(0, 0, 0, 0.00016666668, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2),
+"points": PackedFloat32Array(192, 0, 0, 0.00016666668, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_tn2it"]
+resource_name = "hide_panel"
+length = 0.5
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, 0, 0, 0.16666667, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 192, 0, 0, 0.16666667, -32),
+"times": PackedFloat32Array(0, 0.5)
+}
+
+[sub_resource type="Animation" id="Animation_0xvoe"]
+resource_name = "show_panel"
+length = 0.5
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("panel:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.16666667, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("panel:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(192, 0, 0, 0.16666667, -32, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kuknk"]
+_data = {
+&"RESET": SubResource("Animation_xjtha"),
+&"hide_panel": SubResource("Animation_tn2it"),
+&"show_panel": SubResource("Animation_0xvoe")
+}
+
 [node name="player_panel" type="Control" unique_id=1772656789]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 256.0
-offset_bottom = 288.0
+offset_bottom = 512.0
 pivot_offset_ratio = Vector2(0.5, 0)
 script = ExtResource("1_xjtha")
 
-[node name="panel_infill" type="Panel" parent="." unique_id=1247794224]
+[node name="panel" type="Control" parent="." unique_id=2059068544]
+anchors_preset = 0
+offset_top = 192.0
+offset_right = 256.0
+offset_bottom = 480.0
+
+[node name="panel_infill" type="Panel" parent="panel" unique_id=1247794224]
+unique_name_in_owner = true
 self_modulate = Color(0.99607843, 0.8862745, 0.8862745, 1)
 show_behind_parent = true
 layout_mode = 0
@@ -42,21 +133,22 @@ offset_right = 256.0
 offset_bottom = 288.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_v48t5")
 
-[node name="panel_outline" type="Panel" parent="." unique_id=1129917880]
+[node name="panel_outline" type="Panel" parent="panel" unique_id=1129917880]
+unique_name_in_owner = true
 self_modulate = Color(0.99607843, 0.7921569, 0.7921569, 1)
 layout_mode = 0
 offset_right = 256.0
 offset_bottom = 288.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_p5gxf")
 
-[node name="dice" parent="." unique_id=586810363 instance=ExtResource("1_int48")]
+[node name="dice" parent="panel" unique_id=586810363 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 16.0
 offset_right = 79.99999
 offset_bottom = 80.0
 
-[node name="dice2" parent="." unique_id=1023463915 instance=ExtResource("1_int48")]
+[node name="dice2" parent="panel" unique_id=1023463915 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 96.0
 offset_top = 16.0
@@ -65,7 +157,7 @@ offset_bottom = 80.0
 outline_color = Color(0.9764706, 0.4509804, 0.08627451, 1)
 infill_color = Color(0.99607843, 0.84313726, 0.6666667, 1)
 
-[node name="dice3" parent="." unique_id=1102455485 instance=ExtResource("1_int48")]
+[node name="dice3" parent="panel" unique_id=1102455485 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 176.0
 offset_top = 16.0
@@ -74,7 +166,7 @@ offset_bottom = 80.0
 outline_color = Color(0.98039216, 0.8, 0.08235294, 1)
 infill_color = Color(0.99607843, 0.9764706, 0.7647059, 1)
 
-[node name="dice4" parent="." unique_id=737964624 instance=ExtResource("1_int48")]
+[node name="dice4" parent="panel" unique_id=737964624 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 94.0
@@ -83,7 +175,7 @@ offset_bottom = 157.99983
 outline_color = Color(0.5176471, 0.8, 0.08627451, 1)
 infill_color = Color(0.8509804, 0.9764706, 0.6156863, 1)
 
-[node name="dice5" parent="." unique_id=1497357058 instance=ExtResource("1_int48")]
+[node name="dice5" parent="panel" unique_id=1497357058 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 96.0
 offset_top = 94.0
@@ -92,7 +184,7 @@ offset_bottom = 158.0
 outline_color = Color(0.05490196, 0.64705884, 0.9137255, 1)
 infill_color = Color(0.7294118, 0.9019608, 0.99215686, 1)
 
-[node name="dice6" parent="." unique_id=736658778 instance=ExtResource("1_int48")]
+[node name="dice6" parent="panel" unique_id=736658778 instance=ExtResource("1_int48")]
 layout_mode = 0
 offset_left = 176.0
 offset_top = 94.0
@@ -100,3 +192,7 @@ offset_right = 240.0
 offset_bottom = 158.0
 outline_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
 infill_color = Color(0.9137255, 0.8352941, 1, 1)
+
+[node name="anim" type="AnimationPlayer" parent="." unique_id=550337619]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_kuknk")
